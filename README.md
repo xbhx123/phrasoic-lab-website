@@ -1,5 +1,7 @@
 # PHRASOIC LAB
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 个人知识库 · 设计笔记 · 技术档案
 
 ## 技术栈
